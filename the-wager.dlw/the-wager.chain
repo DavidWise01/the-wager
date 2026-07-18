@@ -1,0 +1,9 @@
+ROOT0-DLW-CHAIN-v1
+index : 1439
+slug  : the-wager
+seal  : 8e8340ed7c2cdecea4d9c08688398e471d1b4a478d5b8a2cb8fdbe4d084f5cbb
+prev  : ab6f7fae6b8eba8a9b1c08745917be5cf0cc093aa62d31843c4484ec3bbe06df
+link  : 8daa054d73b2c08ae60af375df221ec256244893cfe1669ed92ea5cf9c2e1f8e
+head  : 8daa054d73b2c08ae60af375df221ec256244893cfe1669ed92ea5cf9c2e1f8e
+
+— the tether: link = sha256(index|slug|seal|prev). the chain head commits to the whole corpus.
